@@ -38,7 +38,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 # Khairul Fadli — Personal Portfolio
 
-\<p align="center">   A personal portfolio showcasing my journey, technical skills, and projects as a developer. \</p>
+<p align="center">   A personal portfolio showcasing my journey, technical skills, and projects as a developer. </p>
 
 \<p align="center">   \<a href="[https://github.com/khairullfadli](https://github.com/khairullfadli)">     \<img src="[https://img.shields.io/badge/GitHub-Khairul%20Fadli-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Khairul%20Fadli-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<img src="[https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge\&logo=next.js)" alt="Next.js" />   \<img src="[https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react](https://img.shields.io/badge/React-19-20232A?style=for-the-badge\&logo=react)" alt="React" />   \<img src="[https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge\&logo=typescript)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge\&logo=tailwindcss)" alt="Tailwind CSS" /> \</p>
 
