@@ -14,14 +14,16 @@ export default function Blog() {
 
 	return (
 		<div className="w-full max-w-3xl pb-16">
-			<h1 className="mb-10 text-4xl font-bold tracking-tight">{blog.title}</h1>
+			<h1 className="reveal-soft mb-10 text-4xl font-bold tracking-tight">
+				{blog.title}
+			</h1>
 
 			{total === 0 ? (
 				<p className="text-muted">
 					Belum ada post. Tambahkan file .mdx di src/app/blog/posts.
 				</p>
 			) : (
-				<div className="flex flex-col gap-10">
+				<div className="stagger flex flex-col gap-10">
 					<Posts range={[1, 1]} thumbnail />
 					<Posts range={[2, 3]} columns={2} thumbnail />
 					{total > 3 && (

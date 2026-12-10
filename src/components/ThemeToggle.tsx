@@ -11,7 +11,8 @@ export function ThemeToggle() {
 	// Hindari mismatch hydration: tema baru diketahui setelah mount.
 	useEffect(() => setMounted(true), []);
 
-	const next = resolvedTheme === "dark" ? "light" : "dark";
+	// Sebelum mount, server dan client harus menghasilkan nilai yang sama.
+	const next = mounted && resolvedTheme === "dark" ? "light" : "dark";
 
 	return (
 		<button

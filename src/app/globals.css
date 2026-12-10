@@ -67,3 +67,48 @@ body {
 	animation: reveal 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
 	animation-delay: var(--reveal-delay, 0s);
 }
+
+@keyframes reveal-soft {
+	from {
+		opacity: 0;
+		transform: scale(0.97);
+		filter: blur(8px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+		filter: none;
+	}
+}
+
+/* .reveal-soft: satu elemen. .stagger: semua anak langsung muncul berurutan. */
+.reveal-soft,
+.stagger > * {
+	animation: reveal-soft 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+	animation-delay: var(--reveal-delay, 0s);
+}
+
+.stagger > :nth-child(1) {
+	--reveal-delay: 0.08s;
+}
+.stagger > :nth-child(2) {
+	--reveal-delay: 0.16s;
+}
+.stagger > :nth-child(3) {
+	--reveal-delay: 0.24s;
+}
+.stagger > :nth-child(4) {
+	--reveal-delay: 0.32s;
+}
+.stagger > :nth-child(5) {
+	--reveal-delay: 0.4s;
+}
+.stagger > :nth-child(6) {
+	--reveal-delay: 0.48s;
+}
+.stagger > :nth-child(7) {
+	--reveal-delay: 0.56s;
+}
+.stagger > :nth-child(n + 8) {
+	--reveal-delay: 0.64s;
+}

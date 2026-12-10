@@ -21,7 +21,7 @@ export function Projects({ range }: ProjectsProps) {
 	}
 
 	return (
-		<div className="flex flex-col gap-16">
+		<div className="stagger flex flex-col gap-16">
 			{projects.map((post, index) => (
 				<ProjectCard key={post.slug} post={post} priority={index < 2} />
 			))}

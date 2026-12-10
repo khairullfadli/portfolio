@@ -55,7 +55,7 @@ export default function About() {
 			{about.tableOfContent && <TableOfContents sections={sections} />}
 
 			<div className="flex flex-col gap-10 md:flex-row md:gap-12">
-				<aside className="flex flex-col items-center gap-5 self-start md:sticky md:top-28 md:w-56 md:shrink-0">
+				<aside className="reveal-soft flex flex-col items-center gap-5 self-start md:sticky md:top-28 md:w-56 md:shrink-0">
 					{person.avatar ? (
 						<Image
 							src={person.avatar}
@@ -90,7 +90,7 @@ export default function About() {
 				</aside>
 
 				<div className="min-w-0 flex-1">
-					<section id={sections[0].id} className="scroll-mt-28">
+					<section id={sections[0].id} className="stagger scroll-mt-28">
 						{about.cta.display && (
 							<a
 								href={about.cta.href}
@@ -139,7 +139,7 @@ export default function About() {
 						</p>
 					</section>
 
-					<section id={sections[1].id} className="mt-20">
+					<section id={sections[1].id} className="stagger mt-20">
 						<h2 className={heading}>{about.work.title}</h2>
 						<div className="mt-8 flex flex-col gap-10">
 							{about.work.experiences.map((job) => (
@@ -159,7 +159,7 @@ export default function About() {
 						</div>
 					</section>
 
-					<section id={sections[2].id} className="mt-20">
+					<section id={sections[2].id} className="stagger mt-20">
 						<h2 className={heading}>{about.studies.title}</h2>
 						<div className="mt-8 flex flex-col gap-6">
 							{about.studies.institutions.map((school) => (
@@ -172,7 +172,7 @@ export default function About() {
 						</div>
 					</section>
 
-					<section id={sections[3].id} className="mt-20">
+					<section id={sections[3].id} className="stagger mt-20">
 						<h2 className={heading}>{about.technical.title}</h2>
 						<div className="mt-8 flex flex-col gap-8">
 							{about.technical.skills.map((skill) => (

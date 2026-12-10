@@ -1,13 +1,11 @@
-// Semua teks dan data ada di sini. Ubah sesuai dirimu.
-
 export const person = {
 	name: "Khairul Fadli",
 	role: "Full-Stack Developer",
 	// Zona waktu IANA, dipakai untuk jam di header dan di halaman About.
 	timeZone: "Asia/Jakarta",
 	location: "Indonesia/Bekasi",
-	// Taruh foto di public/images/avatar.jpg. Kosongkan untuk memakai inisial.
-	avatar: "/images/avatar.jpg",
+	// foto
+	avatar: "/images/profils.jpg",
 	email: "khairulfadli.job@gmail.com",
 	languages: ["Indonesian", "English", "Japanese"],
 };
